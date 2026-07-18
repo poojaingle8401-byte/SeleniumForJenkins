@@ -1,0 +1,23 @@
+<suite name ="Suite">
+<test name = "TestNG Sample Testing">
+
+
+<groups>
+<run>
+<include name = "smoke"/>		//only run the group
+<include name = "sanity"/>
+
+
+</run>
+</groups>
+<classes>
+
+<class name = "test.SampleTest"/>    //we can run multiple classes through xml file
+<class name = "test.SampleTest2"/>
+
+
+</classes>
+
+</test>
+
+</suite>
