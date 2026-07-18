@@ -1,19 +1,18 @@
-<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name ="Suite" parallel ="classes" thread = "3">
+<test name = "OrangeHRM">
 
-<suite name="Suite">
+<classes>
 
-    <test name="OrangeHRM">
 
-        <classes>
+<class name = "test.LoginTest"/>
+<class name = "test.PIMTest"/>
+<class name = "test.AdminSkillsTest"/>
 
-            <class name="test.LoginTest"/>
 
-            <class name="test.PIMTest"/>
 
-            <class name="test.AdminSkillsTest"/>
+</classes>
 
-        </classes>
 
-    </test>
+</test>
 
 </suite>

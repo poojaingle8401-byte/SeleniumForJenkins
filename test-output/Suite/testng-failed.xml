@@ -1,22 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite parallel="classes" name="Failed suite [Suite]">
-  <test thread-count="5" parallel="classes" name="OrangeHRM(failed)">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="OrangeHRM(failed)">
     <classes>
-      <class name="test.LoginTest">
+      <class name="test.AdminSkillsTest">
         <methods>
           <include name="setup"/>
           <include name="closeBrowser"/>
-          <include name="verifyLogin"/>
+          <include name="verifyAddSkill"/>
         </methods>
-      </class> <!-- test.LoginTest -->
-      <class name="test.PIMTest">
-        <methods>
-          <include name="setup"/>
-          <include name="closeBrowser"/>
-          <include name="verifyAddEmployee"/>
-        </methods>
-      </class> <!-- test.PIMTest -->
+      </class> <!-- test.AdminSkillsTest -->
     </classes>
   </test> <!-- OrangeHRM(failed) -->
 </suite> <!-- Failed suite [Suite] -->

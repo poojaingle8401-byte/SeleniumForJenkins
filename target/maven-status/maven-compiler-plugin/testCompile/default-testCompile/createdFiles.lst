@@ -1,0 +1,8 @@
+base\BaseTest.class
+test\LoginTest.class
+pages\AdminSkillsPage.class
+pages\LoginPage.class
+pages\PIMPage.class
+test\AdminSkillsTest.class
+test\PIMTest.class
+test\TestNG_TC1.class

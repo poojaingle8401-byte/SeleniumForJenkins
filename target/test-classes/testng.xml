@@ -1,22 +1,17 @@
-<suite name ="Suite">
-<test name = "TestNG Sample Testing">
+<suite name ="Suite" parallel ="classes" thread = "3">
+<test name = "OrangeHRM">
 
-
-<groups>
-<run>
-<include name = "smoke"/>		//only run the group
-<include name = "sanity"/>
-
-
-</run>
-</groups>
 <classes>
 
-<class name = "test.SampleTest"/>    //we can run multiple classes through xml file
-<class name = "test.SampleTest2"/>
+
+<class name = "test.LoginTest"/>
+<class name = "test.PIMTest"/>
+<class name = "test.AdminSkillsTest"/>
+
 
 
 </classes>
+
 
 </test>
 
